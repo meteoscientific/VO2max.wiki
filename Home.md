@@ -11,7 +11,7 @@ Welcome to the VO2max wiki.  I'm using this to keep track of the design & develo
 -Make venturi tube shorter making the unit more compact, investigate other changes by modifying the throat position.
 
 ### Then we decided a re-design might suit our goal of a more compact higher performant device.
-   <img src="images/flipped_design_v1-w640-h360.PNG" width="640" height="360">
+   <img src="/images/flipped_design_v1-w640-h360.PNG" width="640" height="360">
 
 
 This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. We will have two points by design that has very realizable pressure difference larger than the old design, meaning better response of pressure sensor. I marked several locations and below what each for:
