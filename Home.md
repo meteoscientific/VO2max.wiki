@@ -1,6 +1,6 @@
-Welcome to the VO2max wiki!
+Welcome to the VO2max wiki.  I'm using this to keep track of the design & development process.
 
-We're making a couple physical improvements to the original design, including adding in CAD files so you can tinker with 'em if you want.  
+### We started with making a couple physical improvements to the original design:
 
 -thicker screw threads so they don't break apart on printing (I used ASA printed in an enclosure and the screw threads broke off three times.)
 
@@ -10,3 +10,12 @@ We're making a couple physical improvements to the original design, including ad
 
 -Make venturi tube shorter making the unit more compact, investigate other changes by modifying the throat position.
 
+### Then we decided a re-design might suit our goal of a more compact higher performant device:
+This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. We will have two points by design that has very realizable pressure difference larger than the old design, meaning better response of pressure sensor. I marked several locations and below what each for:
+1- O2 sensor location
+2- Exhaust (air outlet)
+3- Screw location to the mask
+4- CO2 sensor location
+5- Pressure sensor Location
+
+If we are going to use this design we will need new enclosure where the screen will be right in the front middle section.
