@@ -12,7 +12,7 @@ Welcome to the VO2max wiki.  I'm using this to keep track of the design & develo
 
 ### Then we decided a re-design might suit our goal of a more compact higher performant device.
 <figure>
-    <img src="/images/flipped_design_v1-w640-h360.PNG" width="640" height="360"
+    <img src="images/flipped_design_v1-w640-h360.PNG" width="640" height="360"
          alt="Redesign">
     <figcaption>Redesigned housing.</figcaption>
 </figure><br><br>
