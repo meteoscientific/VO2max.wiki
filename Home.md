@@ -12,7 +12,7 @@ Welcome to the VO2max wiki.  I'm using this to keep track of the design & develo
 
 ### Then we decided a re-design might suit our goal of a more compact higher performant device.
 
-![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/redesign _of_VO2_Max_housing.png)
+![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/redesign_of_VO2_Max_housing.png)
 
 This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. We will have two points by design that has very realizable pressure difference larger than the old design, meaning better response of pressure sensor. I marked several locations and below what each for:
 1- O2 sensor location
