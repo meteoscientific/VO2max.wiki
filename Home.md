@@ -14,11 +14,8 @@ Welcome to the VO2max wiki.  I'm using this to keep track of the design & develo
 
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/redesign_of_VO2_Max_housing.png)
 
-This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. We will have two points by design that has very realizable pressure difference larger than the old design, meaning better response of pressure sensor. I marked several locations and below what each for:
-1- O2 sensor location
-2- Exhaust (air outlet)
-3- Screw location to the mask
-4- CO2 sensor location
-5- Pressure sensor Location
+This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. We will have two points by design that has very realizable pressure difference larger than the old design, meaning better response of pressure sensor. 
+
+![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/flipped_CFD_results_w_velocity_contours.png)
 
 If we are going to use this design we will need new enclosure where the screen will be right in the front middle section.
