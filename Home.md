@@ -4,7 +4,7 @@ This project started with the very cool idea from [rabbitcreek over on Instructa
 
 Still, I thought I might be able to level it up a bit.  ;)
 
-We started with making a couple physical improvements to the original (improved) design, which looks like this:
+We started with the original (improved) design, which looks like this:
 
 ![Original build, pic from Ivor](https://github.com/meteoscientific/VO2max/blob/main/images/built2.jpg)
 
