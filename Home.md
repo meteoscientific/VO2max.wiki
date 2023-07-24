@@ -4,7 +4,7 @@ This project started with the very cool idea from [rabbitcreek over on Instructa
 
 Still, I thought I might be able to level it up a bit.  ;)
 
-### We started with making a couple physical improvements to the original design:
+We started with making a couple physical improvements to the original (improved) design, which looks like this.  The white box is for the CO2 sensor addition.
 
 ![Original build, pic from Ivor](https://github.com/meteoscientific/VO2max/blob/main/images/built2.jpg)
 
@@ -16,6 +16,13 @@ Fix #2 - Improve the sensor accuracy through design.  I hired a computational fl
 Fix #3 - After reading reports of the O2 sensor getting saturated, I asked if we could improve that.  He modified the O2 sensor position and added an internal duct for it to reduce humidity (water vapor) accumulating over the sensor and getting it damaged or malfunctioning.  This prolongs the operating effectiveness and efficiency of the sensor.
 
 Fix #4 - Make it so it wasn't a giant tube hanging off your face.  I asked to make venturi tube shorter making the unit more compact, investigate other changes by modifying the throat position.
+
+I also talked to an expert (associate professor of integrated physiology and health science who had done testing of a commercially available VO2 mask) and asked about what might make for a great design.  He highlighted a few factors:
+-mask weight
+-mask fit
+-sensor accuracy
+
+He also brought up measuring RER (Respiratory Equivalent Ratio) aka a way to see if you're in "fat burning mode (my words, not his) using the O2 and CO2 sensors, and we talked about how a "normal" athlete might use this device.  With that...
 
 ### V2 Redesign
 After fiddling with all that and getting the fixes in, the CFD guy asked if he could play with the design to improve it.  I said yes, and two days later had this:
