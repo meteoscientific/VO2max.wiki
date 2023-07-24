@@ -42,6 +42,7 @@ Want to see what that looks like?  He ran a simulation to check it, and we got t
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/flipped_CFD_results_w_velocity_contours.png)
 
 We then added in the tubes for the pressure differential sensor and ran Velocity, Vapor, and Pressure on the design.  Here's how that looks:
+
 Velocity
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Velocity-Contours.png)
 
