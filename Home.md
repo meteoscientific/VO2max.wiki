@@ -1,21 +1,31 @@
 Welcome to the VO2max wiki.  I'm using this to keep track of the design & development process.
 
+This project started with the very cool idea from [rabbitcreek over on Instructables to build your own VO2 Max Mask.](https://www.instructables.com/Accurate-VO2-Max-for-Zwift-and-Strava/).  Improved upon by a few folks, it was a neat project.
+
+Still, I thought I might be able to level it up a bit.  ;)
+
 ### We started with making a couple physical improvements to the original design:
 
--thicker screw threads so they don't break apart on printing (I used ASA printed in an enclosure and the screw threads broke off three times.)
+![Original build, pic from Ivor](https://github.com/meteoscientific/VO2max/blob/main/images/built2.jpg)
 
--Change the design of the ports to the CO2 sensor in order to isolate it from pressure fluctuations and give a wide enough opening for fast readings.  Regarding the pressure fluctuations sensitivity, rounded walls around each hole extruded outwards provide isolation from the air pressure thus providing better readings accuracy.
+I printed the parts a few times in ASA.  I run and hike in hot weather, and I'm frankly careless with my gear, so I knew I'd be leaving this in a hot car or bringing it out in the sun.  The screw threads on the original broke 3 times in a row, so I knew I need to fix that.
+Fix #1 - Thicker screw threads so they don't break apart on printing (I used ASA printed in an enclosure and the screw threads broke off three times.)
 
--Modified the O2 sensor position and added internal duct for it to reduce humidity (water vapor) accumulating over the sensor and getting it damaged or malfunctioning.  This prolongs the operating effectiveness and efficiency of the sensor.
+Fix #2 - Improve the sensor accuracy through design.  I hired a computational fluid dynamics expert to take a look and see what we might be able to improve.  He started with suggesting we change the design of the ports to the CO2 sensor in order to isolate it from pressure fluctuations and give a wide enough opening for fast readings.  Regarding the pressure fluctuations sensitivity, rounded walls around each hole extruded outwards provide isolation from the air pressure thus providing better readings accuracy.
 
--Make venturi tube shorter making the unit more compact, investigate other changes by modifying the throat position.
+Fix #3 - After reading reports of the O2 sensor getting saturated, I asked if we could improve that.  He modified the O2 sensor position and added an internal duct for it to reduce humidity (water vapor) accumulating over the sensor and getting it damaged or malfunctioning.  This prolongs the operating effectiveness and efficiency of the sensor.
 
-### Then we decided a re-design might suit our goal of a more compact higher performant device.
+Fix #4 - Make it so it wasn't a giant tube hanging off your face.  I asked to make venturi tube shorter making the unit more compact, investigate other changes by modifying the throat position.
+
+### V2 Redesign
+After fiddling with all that and getting the fixes in, the CFD guy asked if he could play with the design to improve it.  I said yes, and two days later had this:
 
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/redesign_of_VO2_Max_housing.png)
 
-This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. We will have two points by design that has very realizable pressure difference larger than the old design, meaning better response of pressure sensor. 
+Damn!  This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. This gives us two points by design that has very realizable pressure difference that is larger than the old design, meaning better response of pressure sensor. 
+
+He ran a simulation to check it, and we got this:
 
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/flipped_CFD_results_w_velocity_contours.png)
 
-If we are going to use this design we will need new enclosure where the screen will be right in the front middle section.
+Of course, this is v1.4, it's v2, so...if we are going to use this design we will need new enclosure where the screen will be right in the front middle section.
