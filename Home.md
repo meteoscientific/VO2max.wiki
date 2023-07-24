@@ -41,6 +41,6 @@ Want to see what that looks like?  He ran a simulation to check it, and we got t
 
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/flipped_CFD_results_w_velocity_contours.png)
 
-This is where everything will plug in, though as of today I'm still waiting on my 3D print designer to come back and let us know whether or not this is reasonable to easily print.
+As of today I'm still waiting on my 3D print designer to come back and let us know whether or not this design is reasonable to easily print.
 
-Of course,  we are going to use this design we will need new enclosure where the screen will be right in the front middle section.
+Of course, if we are going to use this design, which is totally new, we will need a new enclosure where the screen will be right in the front middle section.
