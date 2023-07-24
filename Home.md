@@ -28,7 +28,7 @@ I also talked to an expert (associate professor of integrated physiology and hea
 - mask fit
 - sensor accuracy
 
-He also brought up measuring RER (Respiratory Equivalent Ratio) aka a way to see if you're in "fat burning mode (my words, not his) using the O2 and CO2 sensors, and we talked about how a "normal" athlete might use this device.  It made me think of how the athlete or coach sees the data, but first...
+As we talked about how I might use this, he brought up measuring RER (Respiratory Equivalent Ratio) aka a way to see if you're in "fat burning mode (my words, not his) using the O2 and CO2 sensors.  It made me think of how the athlete or coach sees the data, but first...
 
 ### V2 Redesign
 After fiddling with all that and getting the fixes in, the CFD guy asked if he could play with the design to improve it.  I said yes, and two days later had this:
