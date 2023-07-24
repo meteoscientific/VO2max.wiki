@@ -41,6 +41,17 @@ Want to see what that looks like?  He ran a simulation to check it, and we got t
 
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/flipped_CFD_results_w_velocity_contours.png)
 
+We then added in the tubes for the pressure differential sensor and ran Velocity, Vapor, and Pressure on the design.  Here's how that looks:
+Velocity
+![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Velocity-Contours.png)
+
+Vapor
+![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Vapor-Contours.png)
+
+Pressure
+![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Pressure-Contours.png)
+
+
 As of today I'm still waiting on my 3D print designer to come back and let us know whether or not this design is reasonable to easily print.
 
 Of course, if we are going to use this design, which is totally new, we will need a new enclosure where the screen will be right in the front middle section.
