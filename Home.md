@@ -1,6 +1,6 @@
 Welcome to the VO2max wiki.  I'm using this to keep track of the design & development process.
 
-This project started with the very cool idea from [rabbitcreek over on Instructables to build your own VO2 Max Mask.](https://www.instructables.com/Accurate-VO2-Max-for-Zwift-and-Strava/).  Improved upon by a few folks (ivorhewitt, janm2000, and urissel), it was a neat project.
+This project started with the very cool idea from [rabbitcreek over on Instructables to build your own VO2 Max Mask.](https://www.instructables.com/Accurate-VO2-Max-for-Zwift-and-Strava/)  Improved upon by a few folks (ivorhewitt, janm2000, and urissel), it was a neat project.
 
 Still, I thought I might be able to level it up a bit.  ;)
 
