@@ -1,18 +1,25 @@
 Welcome to the VO2max wiki.  I'm using this to keep track of the design & development process.
 
-This project started with the very cool idea from [rabbitcreek over on Instructables to build your own VO2 Max Mask.](https://www.instructables.com/Accurate-VO2-Max-for-Zwift-and-Strava/)  Improved upon by a few folks (ivorhewitt, janm2000, and urissel), it was a neat project.
+This project started with the very cool idea from [rabbitcreek over on Instructables to build your own VO2 Max Mask.](https://www.instructables.com/Accurate-VO2-Max-for-Zwift-and-Strava/)  Improved upon by a few folks (ivorhewitt, janm2000, and urissel), it was (and IS!) a neat project.
 
-Still, I thought I might be able to level it up a bit.  ;). I'm documenting some of it over on the [GK YT channel, feel free to check that out here](https://www.youtube.com/playlist?list=PLk-UIw6xq0ZaGEI-XDsKKGBNXSbt0FkJM).  Those videos are a little random, I'll probably be the most organized on this Wiki. 
+Still, I thought I might be able to contribute a bit more with the following methods and goals:
+- Organize and direct experts in their fields to improve specific aspects.
+- Deliver 3D print files that are easily printed in ASA with any home 3D printer (I've got a Prusa).
+- Additionally, provide CAD print files so anyone can quickly manipulate, assess, and improve this.
+- Develop an improved structural design that was more compact and less "tube off the face"
+- Improve instructions for a casual DIY'er (someone who has soldered before and can put together an IKEA kitchen)
 
-Ok, so...we started with the original (improved) design, which looks like this:
+I'm documenting a few aspects over on the [GK YT channel, feel free to check that out here](https://www.youtube.com/playlist?list=PLk-UIw6xq0ZaGEI-XDsKKGBNXSbt0FkJM).  Those videos are a little random, I'll probably be the most organized on this Wiki. 
+
+Ok, so...we started with the original (improved) design, here's Ivor's pic of his build:
 
 ![Original build, pic from Ivor](https://github.com/meteoscientific/VO2max/blob/main/images/built2.jpg)
 
-Cool, right?  But also maybe a little awkward.  I printed the parts a few times in ASA with varying results.  
+Cool, right?  But also maybe a little awkward, especially if you're going to run or lift weights or generally jackass around the great outdoors.  I printed the parts a few times in ASA with varying results.  
 
-Why ASA?  I run and hike in hot weather, and I'm frankly careless with my gear.  I knew I'd be leaving this in a hot car or bringing it out in the sun; PLA or PETG wouldn't cut it.  Among other misfires, the screw threads on the original Venturi tube broke 3 times in a row, so I knew I needed to fix that.
+Why ASA?  I run and hike and fly in hot weather, and I'm frankly careless with my gear.  I knew I'd be leaving this in a hot car or bringing it out in the sun; PLA or PETG wouldn't cut it.  Among other misfires, the screw threads on the original Venturi tube broke 3 times in a row, so I knew I needed to fix that.
 
-**Fix #1** - Thicker screw threads so they don't break apart on printing (I used ASA printed in an enclosure and the screw threads broke off three times.)
+**Fix #1** - Thicker screw threads so they don't break apart on printing.
 
 **Fix #2** - Improve the sensor accuracy through design.  I hired a computational fluid dynamics expert to take a look and see what we might be able to improve.  He started with suggesting we change the design of the ports to the CO2 sensor in order to isolate it from pressure fluctuations and give a wide enough opening for fast readings.  Regarding the pressure fluctuations sensitivity, rounded walls around each hole extruded outwards provide isolation from the air pressure thus providing better readings accuracy.
 
@@ -54,7 +61,7 @@ We then added in the tubes for the pressure differential sensor and ran Velocity
 ### Pressure
 ![Pressure](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Pressure-Contours.png)
 
-We sent it to our 3D print designer to come back and let us know whether or not this design is reasonable to easily print.  His rec was to just print it and see what happens, so I did.  This is what we got (the grey is the new tube printed in PLA, the red is the ASA mask attachment point.)
+We sent it to our 3D print designer (the same guy who did the [Soil Moisture Sensor housing](https://www.printables.com/model/421370-makerfabs-soil-moisture-sensor-lorawan-housing) to come back and let us know whether or not this design is reasonable to easily print.  His rec was to just print it and see what happens, so I did.  This is what we got (the grey is the new tube printed in PLA, the red is the ASA mask attachment point.)
 
 ![First print of v4](https://github.com/meteoscientific/VO2max/blob/main/images/first_print_v4_test.jpg)
 
