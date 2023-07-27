@@ -8,7 +8,9 @@ Ok, so...we started with the original (improved) design, which looks like this:
 
 ![Original build, pic from Ivor](https://github.com/meteoscientific/VO2max/blob/main/images/built2.jpg)
 
-Cool, right?  But also maybe a little awkward.  I printed the parts a few times in ASA.  I run and hike in hot weather, and I'm frankly careless with my gear, so I knew I'd be leaving this in a hot car or bringing it out in the sun; PLA or PETG wouldn't cut it.  Among other misfires, the screw threads on the original venturi tube broke 3 times in a row, so I knew I needed to fix that.
+Cool, right?  But also maybe a little awkward.  I printed the parts a few times in ASA with varying results.  
+
+Why ASA?  I run and hike in hot weather, and I'm frankly careless with my gear.  I knew I'd be leaving this in a hot car or bringing it out in the sun; PLA or PETG wouldn't cut it.  Among other misfires, the screw threads on the original Venturi tube broke 3 times in a row, so I knew I needed to fix that.
 
 **Fix #1** - Thicker screw threads so they don't break apart on printing (I used ASA printed in an enclosure and the screw threads broke off three times.)
 
@@ -16,7 +18,7 @@ Cool, right?  But also maybe a little awkward.  I printed the parts a few times 
 
 **Fix #3** - After reading reports of the O2 sensor getting saturated, I asked if we could improve that.  He modified the O2 sensor position and added an internal duct for it to reduce humidity (water vapor) accumulating over the sensor and getting it damaged or malfunctioning.  This prolongs the operating effectiveness and efficiency of the sensor.
 
-**Fix #4** - Make it so it wasn't a giant tube hanging off your face.  I asked to make venturi tube shorter making the unit more compact, investigate other changes by modifying the throat position.
+**Fix #4** - Make it so it wasn't a giant tube hanging off your face.  I asked to make the Venturi tube shorter making the unit more compact, investigate other changes by modifying the throat position.
 
 We ran some simulations on it, and it looked good.
 
@@ -28,14 +30,14 @@ I also talked to an expert (associate professor of integrated physiology and hea
 - mask fit
 - sensor accuracy
 
-As we talked about how I might use this, he brought up measuring RER (Respiratory Equivalent Ratio) aka a way to see if you're in "fat burning mode (my words, not his) using the O2 and CO2 sensors.  It made me think of how the athlete or coach sees the data, but first...
+As we talked about how I might use this, he brought up measuring RER (Respiratory Equivalent Ratio) aka a way to see if you're in "fat burning mode" (my words, not his) using the O2 and CO2 sensors.  It made me think of how the athlete or coach sees the data, but first...
 
 ### V2 Redesign
 After fiddling with all that and getting the fixes in, the CFD guy asked if he could play with the design to improve it.  I said yes, and two days later had this:
 
 ![Redesign](https://github.com/meteoscientific/VO2max/blob/main/images/redesign_of_VO2_Max_housing.png)
 
-I was pumped!  This eliminates the need for a venturi effect (the throat in the old design) to measure pressure difference. It also gives us two points by design with pressure differences that are larger than the old design, meaning better response of pressure sensor. 
+I was pumped!  This eliminates the need for a Venturi effect (the throat in the old design) to measure pressure difference. It gives us two points by design with pressure differences that are larger than the old design, meaning better response of pressure sensor. 
 
 Want to see what that looks like?  He ran a simulation to check it, and we got this:
 
@@ -51,7 +53,6 @@ Vapor
 
 Pressure
 ![Pressure](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Pressure-Contours.png)
-
 
 We sent it to our 3D print designer to come back and let us know whether or not this design is reasonable to easily print.  His rec was to just print it and see what happens, so I did.  This is what we got (the grey is the new tube printed in PLA, the red is the ASA mask attachment point.)
 
