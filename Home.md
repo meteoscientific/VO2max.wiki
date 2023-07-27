@@ -45,17 +45,19 @@ Want to see what that looks like?  He ran a simulation to check it, and we got t
 
 We then added in the tubes for the pressure differential sensor and ran Velocity, Vapor, and Pressure on the design.  Here's how that looks:
 
-Velocity
+### Velocity
 ![Velocity](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Velocity-Contours.png)
 
-Vapor
+### Vapor
 ![Vapor](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Vapor-Contours.png)
 
-Pressure
+### Pressure
 ![Pressure](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Pressure-Contours.png)
 
 We sent it to our 3D print designer to come back and let us know whether or not this design is reasonable to easily print.  His rec was to just print it and see what happens, so I did.  This is what we got (the grey is the new tube printed in PLA, the red is the ASA mask attachment point.)
 
 ![First print of v4](https://github.com/meteoscientific/VO2max/blob/main/images/first_print_v4_test.jpg)
 
-Of course, if we are going to use this design, which is totally new, we will need a new enclosure where the screen will be right in the front middle section.
+Of course, if we are going to use this design, which is totally new, we will need a new way to mount where the screen will be right in the front middle section, as well as figuring out where the battery and switch will go along with how the CO2 sensor will mount.  
+
+Onward!
