@@ -2,9 +2,9 @@ Welcome to the VO2max wiki.  I'm using this to keep track of the design & develo
 
 This project started with the very cool idea from [rabbitcreek over on Instructables to build your own VO2 Max Mask.](https://www.instructables.com/Accurate-VO2-Max-for-Zwift-and-Strava/)  Improved upon by a few folks (ivorhewitt, janm2000, and urissel), it was a neat project.
 
-Still, I thought I might be able to level it up a bit.  ;)
+Still, I thought I might be able to level it up a bit.  ;). I'm documenting some of it over on the [GK YT channel, feel free to check that out here](https://www.youtube.com/playlist?list=PLk-UIw6xq0ZaGEI-XDsKKGBNXSbt0FkJM).  Those videos are a little random, I'll probably be the most organized on this Wiki. 
 
-We started with the original (improved) design, which looks like this:
+Ok, so...we started with the original (improved) design, which looks like this:
 
 ![Original build, pic from Ivor](https://github.com/meteoscientific/VO2max/blob/main/images/built2.jpg)
 
