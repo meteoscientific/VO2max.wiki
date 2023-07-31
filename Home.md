@@ -10,7 +10,7 @@ Still, I thought I might be able to contribute a bit more with the following met
 - Organize and direct experts in their fields to improve specific aspects.
 - Deliver 3D print files that are easily printed in ASA with any home 3D printer (I've got a Prusa).
 - Additionally, provide CAD print files so anyone can quickly manipulate, assess, and improve this.
-- Develop an improved structural design that was more compact and less "tube off the face"
+- Develop an improved structural design that was more compact and less "tube hanging off the face"
 - Improve instructions for a casual DIY'er (someone who has soldered before and can put together an IKEA kitchen)
 
 I'm documenting a few aspects over on the [GK YT channel, feel free to check that out here](https://www.youtube.com/playlist?list=PLk-UIw6xq0ZaGEI-XDsKKGBNXSbt0FkJM).  Those videos are a little random, I'll probably be the most organized on this Wiki. 
