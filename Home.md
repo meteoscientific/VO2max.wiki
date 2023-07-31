@@ -1,4 +1,8 @@
-Welcome to the VO2max wiki.  I'm using this to keep track of the design & development process.
+Welcome to the VO2max wiki.  I'm using this to keep track of the design & development process of plans for a publicly available well designed V02 measuring mask that costs under $200 to build.
+
+Athletes use VO2 to assess how hard they're working.  We can use it to measure the effectiveness of training programs.  Currently, getting a VO2 measurement is kind of a pain to access.  Typically you'll book time on a machine that costs $30-60k, pay anywhere from $60-150 each time you use it, and only get that one "snapshot" in time of your VO2 on that day.  Most machines are treadmills or bikes, so if you're into rowing, weighlifting, hiking, tennis, or anything other than cycling or running, you won't get a direct transfer for YOUR sport.
+
+The device proposed here makes it much easier for the average athlete to incorporate VO2 into their training program for their specific sport.  For those of us athlete-nerds, this is a fun and super useful project!
 
 This project started with the very cool idea from [rabbitcreek over on Instructables to build your own VO2 Max Mask.](https://www.instructables.com/Accurate-VO2-Max-for-Zwift-and-Strava/)  Improved upon by a few folks (ivorhewitt, janm2000, and urissel), it was (and IS!) a neat project.
 
