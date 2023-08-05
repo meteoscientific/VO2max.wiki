@@ -71,4 +71,5 @@ We sent it to our 3D print designer (the same guy who did the [Soil Moisture Sen
 
 Of course, if we are going to use this design, which is totally new, we will need a new way to mount where the screen will be right in the front middle section, as well as figuring out where the battery and switch will go along with how the CO2 sensor will mount.  
 
-Onward!
+** 04 Aug 2023 **
+Got the new 3D print files in that have the proposed attachment points on 'em.  Made a new directory in the main git for Test 3D Print files, feel free to check some of those out and propose any mods.  I've been updating the [YouTube playlist](https://www.youtube.com/playlist?list=PLk-UIw6xq0ZaGEI-XDsKKGBNXSbt0FkJM) so you can follow along.  So pumped on the progress!
