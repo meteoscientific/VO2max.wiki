@@ -77,10 +77,10 @@ Got the new 3D print files in that have the proposed attachment points on 'em.  
 **12 Aug 2023**
 Both Travis and I have printed the thing out, have all the sensors, and have mounted them.  The BMP280 has been causing me some problems as far as not showing up or throwing an error.  I ended up using hot glue to attach the power switch and velcro for the battery so it wasn't flopping around.  The original CFD assist doesn't have the programming skills to help make sure everything is working, so I've looped in a new CFD/design expert to help out, he provided the EU BOM and has also suggested investigating a new oxygen sensor. 
 
-*While going over the parts needed I found two interesting bits about the O2 sensor:
+*While going over the parts needed I found two interesting bits about the O2 sensor:*
 
-1. The used sensor looks to be a Winsen model, which seems to be a clone of a Honeywell sensor with slightly worse specs. One big differentiator is that the Winsen sensors cannot be exposed to water droplets / moisture. The Honeywell 40VX in contrast will eventually stop working due to the membrane clogging with droplets, but other than that there's no reduced functionality (according to their docs).
+*1. The used sensor looks to be a Winsen model, which seems to be a clone of a Honeywell sensor with slightly worse specs. One big differentiator is that the Winsen sensors cannot be exposed to water droplets / moisture. The Honeywell 40VX in contrast will eventually stop working due to the membrane clogging with droplets, but other than that there's no reduced functionality (according to their docs).*
 
-2. There is another Honeywell sensor called the PBT-18.10 (CityTech is now Honeywell). Nearly all (including medical) O2 sensors hover around the 15 second mark for their T90 spec. This means that for a variation in measurement circumstances it'll take 15 seconds to reach an output value of 90% of what the sensor should measure. The PBT sensor is the only sensor I found able to do it in about 5 seconds. It should be able to do much better for mapping O2 cycles.*
+*2. There is another Honeywell sensor called the PBT-18.10 (CityTech is now Honeywell). Nearly all (including medical) O2 sensors hover around the 15 second mark for their T90 spec. This means that for a variation in measurement circumstances it'll take 15 seconds to reach an output value of 90% of what the sensor should measure. The PBT sensor is the only sensor I found able to do it in about 5 seconds. It should be able to do much better for mapping O2 cycles.*
 
 I've ordered the new sensor, waiting on it to arrive. 
