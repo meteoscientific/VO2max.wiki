@@ -75,7 +75,11 @@ Of course, if we are going to use this design, which is totally new, we will nee
 Got the new 3D print files in that have the proposed attachment points on 'em.  Made a new directory in the main git for Test 3D Print files, feel free to check some of those out and propose any mods.  I've been updating the [YouTube playlist](https://www.youtube.com/playlist?list=PLk-UIw6xq0ZaGEI-XDsKKGBNXSbt0FkJM) so you can follow along.  So pumped on the progress!
 
 **12 Aug 2023**
-Both Travis and I have printed the thing out, have all the sensors, and have mounted them.  The BMP280 has been causing me some problems as far as not showing up or throwing an error.  I ended up using hot glue to attach the power switch and velcro for the battery so it wasn't flopping around.  The original CFD assist doesn't have the programming skills to help make sure everything is working, so I've looped in a new CFD/design expert to help out, he provided the EU BOM and has also suggested investigating a new oxygen sensor. 
+Both Travis and I have printed the thing out, have all the sensors, and have mounted them.  
+
+![Print with sensors mounted](https://github.com/meteoscientific/VO2max/blob/main/images/first-print-with-sensors-mounted.jpg)
+
+The BMP280 has been causing me some problems as far as not showing up or throwing an error.  I ended up using hot glue to attach the power switch and velcro for the battery so it wasn't flopping around.  The original CFD assist doesn't have the programming skills to help make sure everything is working, so I've looped in a new CFD/design expert to help out, he provided the EU BOM and has also suggested investigating a new oxygen sensor. 
 
 *While going over the parts needed I found two interesting bits about the O2 sensor:*
 
