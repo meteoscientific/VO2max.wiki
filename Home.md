@@ -65,7 +65,7 @@ We then added in the tubes for the pressure differential sensor and ran Velocity
 ### Pressure
 ![Pressure](https://github.com/meteoscientific/VO2max/blob/main/images/V4-Pressure-Contours.png)
 
-We sent it to our 3D print designer (the same guy who did the [Soil Moisture Sensor housing](https://www.printables.com/model/421370-makerfabs-soil-moisture-sensor-lorawan-housing) to come back and let us know whether or not this design is reasonable to easily print.  His rec was to just print it and see what happens, so I did.  This is what we got (the grey is the new tube printed in PLA, the red is the ASA mask attachment point.)
+We sent it to our 3D print designer (the same guy who did the [Soil Moisture Sensor housing](https://www.printables.com/model/421370-makerfabs-soil-moisture-sensor-lorawan-housing)) to come back and let us know whether or not this design is reasonable to easily print.  His rec was to just print it and see what happens, so I did.  This is what we got (the grey is the new tube printed in PLA, the red is the ASA mask attachment point.)
 
 ![First print of v4](https://github.com/meteoscientific/VO2max/blob/main/images/first_print_v4_test.jpg)
 
@@ -79,7 +79,7 @@ Both Travis and I have printed the thing out, have all the sensors, and have mou
 
 ![Print with sensors mounted](https://github.com/meteoscientific/VO2max/blob/main/images/first-print-with-sensors-mounted.jpg)
 
-The BMP280 has been causing me some problems as far as not showing up or throwing an error.  I ended up using hot glue to attach the power switch and velcro for the battery so it wasn't flopping around.  The original CFD assist doesn't have the programming skills to help make sure everything is working, so I've looped in a new CFD/design expert to help out, he provided the EU BOM and has also suggested investigating a new oxygen sensor. 
+The BMP280 has been causing me some problems as far as not showing up or throwing an error.  I ended up using hot glue to attach the power switch and velcro for the battery so it wasn't flopping around.  The original CFD assist doesn't have the programming skills to help make sure everything is working, so I've looped in a new CFD/design expert to help out. He provided the EU BOM and has also suggested investigating a new oxygen sensor. 
 
 *While going over the parts needed I found two interesting bits about the O2 sensor:*
 
