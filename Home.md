@@ -88,3 +88,25 @@ The BMP280 has been causing me some problems as far as not showing up or throwin
 *2. There is another Honeywell sensor called the PBT-18.10 (CityTech is now Honeywell). Nearly all (including medical) O2 sensors hover around the 15 second mark for their T90 spec. This means that for a variation in measurement circumstances it'll take 15 seconds to reach an output value of 90% of what the sensor should measure. The PBT sensor is the only sensor I found able to do it in about 5 seconds. It should be able to do much better for mapping O2 cycles.*
 
 I've ordered the new sensor, waiting on it to arrive. 
+
+16Aug2023
+Stefan has proposed a new design, we're calling it "V4 - the Snork".  This one is smaller but still untested.  If you want to try testing the initial prints (they don't fit the mask, so it would be more to just have something in your hand) you can look in the 3D file folder.  We're sorting through getting a few correct basics, like the mass flow of air exhaled by athletes.
+
+Here's a (very) rough print of the new design:
+![Snork print 1](https://github.com/meteoscientific/VO2max/blob/main/images/v4_snork/v4_snork_1.jpg)
+
+and another of the back side of it.  Again, these are super rough prints just to give an idea of how big it is.
+![Backside of Snork](https://github.com/meteoscientific/VO2max/blob/main/images/v4_snork/v4_snork_3.jpg)
+
+
+Here's how it looks under CFD modeling from a side view:
+![CFD model of Snork](https://github.com/meteoscientific/VO2max/blob/main/images/v4_snork/v4_snork_CFD_1.PNG)
+
+Here are a few notes from Stefan on this (and the ongoing design 
+*[Here](https://en.wikipedia.org/wiki/Breathing_performance_of_regulators) are some guidelines on what -for example- the EU feels is the maximum safe effort for exhaling through something: 2500 Pa (back pressure).* 
+
+*I've adjusted the CFD parameters for the 200L/min figure and some further data I dug up showing a 4 second respiratory cycle, a faster ramp-up and a slower ramp-down. I've also setup the two key variables: Back-pressure and Differential pressure (difference between the two pressure sensor ports).* 
+
+*It's still running, but extrapolating the trend the tweaked S design would end up at ~1900 Pa BP and ~500 Pa DP. The sensor full scale is 250Pa so we should target ~200 to have a bit of margin, meaning the venturi should be slightly larger to get the least BP.*
+
+*One note: Just seeing the condensation results it looks like it's important to keep the velocity in the device high, any low speed zone will cause condensation.*
