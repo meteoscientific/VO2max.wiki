@@ -89,8 +89,9 @@ The BMP280 has been causing me some problems as far as not showing up or throwin
 
 I've ordered the new sensor, waiting on it to arrive. 
 
-16Aug2023
-Stefan has proposed a new design, we're calling it "V4 - the Snork".  This one is smaller but still untested.  If you want to try testing the initial prints (they don't fit the mask, so it would be more to just have something in your hand) you can look in the 3D file folder.  We're sorting through getting a few correct basics, like the mass flow of air exhaled by athletes.
+**16Aug2023**
+
+Stefan has proposed a new design, we're calling it "V4 - the Snork".  This one is smaller but still untested.  If you want to try testing the initial prints (they don't fit the mask, so it would be more to just have something in your hand) you can look in the [3D file folder](https://github.com/meteoscientific/VO2max/tree/main/3d-print-files/v4-snork).  We're sorting through getting a few correct basics, like the mass flow of air exhaled by athletes.
 
 Here's a (very) rough print of the new design:
 ![Snork print 1](https://github.com/meteoscientific/VO2max/blob/main/images/v4_snork/v4_snork_1.jpg)
