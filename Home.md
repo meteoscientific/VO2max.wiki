@@ -103,7 +103,8 @@ and another of the back side of it.  Again, these are super rough prints just to
 Here's how it looks under CFD modeling from a side view:
 ![CFD model of Snork](https://github.com/meteoscientific/VO2max/blob/main/images/v4_snork/v4_snork_CFD_1.PNG)
 
-Here are a few notes from Stefan on this (and the ongoing design 
+Here are a few notes from Stefan on this (and the ongoing design)
+ 
 *[Here](https://en.wikipedia.org/wiki/Breathing_performance_of_regulators) are some guidelines on what -for example- the EU feels is the maximum safe effort for exhaling through something: 2500 Pa (back pressure).* 
 
 *I've adjusted the CFD parameters for the 200L/min figure and some further data I dug up showing a 4 second respiratory cycle, a faster ramp-up and a slower ramp-down. I've also setup the two key variables: Back-pressure and Differential pressure (difference between the two pressure sensor ports).* 
