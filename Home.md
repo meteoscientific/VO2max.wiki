@@ -112,3 +112,13 @@ Here are a few notes from Stefan on this (and the ongoing design)
 *It's still running, but extrapolating the trend the tweaked S design would end up at ~1900 Pa BP and ~500 Pa DP. The sensor full scale is 250Pa so we should target ~200 to have a bit of margin, meaning the venturi should be slightly larger to get the least BP.*
 
 *One note: Just seeing the condensation results it looks like it's important to keep the velocity in the device high, any low speed zone will cause condensation.*
+
+**29 August 2023**
+Stefan came out with the v2 of the snork design.  There are o-rings under the pressure sensor now, size OD4 x 1mm
+ - Same 4x1 O-rings are used under the CO2 sensor ports.
+ - For the CO2 module humidity sensor there's a 3x1 O-ring needed.
+ - The face mask has a front edge which goes in a conic adapter face on the housing. This face needs most accuracy so it's recommended to print the housing with this bit facing up (for FDM). For resin prints mine is printed just 30-degrees rotated from shown (a little more vertical).
+ - The rear 'chamber' fits the CO2 sensor. My idea was to add a small lid to this to hold the sensor in place. Not implemented yet.
+ - The USB is facing upward, I know. Not as good as before, but it allowed for a pretty compact battery position, with the battery weight inward (makes the mask feel less clumsy imho).
+[10:39 PM]
+ - PS. The O-rings can be found in assortment boxes, I think mine came from a local hardware store
