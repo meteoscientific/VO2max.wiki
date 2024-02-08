@@ -122,3 +122,7 @@ Stefan came out with the v2 of the snork design.  There are o-rings under the pr
  - The USB is facing upward, I know. Not as good as before, but it allowed for a pretty compact battery position, with the battery weight inward (makes the mask feel less clumsy imho).
 [10:39 PM]
  - PS. The O-rings can be found in assortment boxes, I think mine came from a local hardware store
+
+**08 Feb 2024**
+We're continuing with the development of this, currently pursuing a SBIR grant to support this.  Super fun!
+
