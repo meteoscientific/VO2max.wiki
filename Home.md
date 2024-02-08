@@ -125,4 +125,7 @@ Stefan came out with the v2 of the snork design.  There are o-rings under the pr
 
 **08 Feb 2024**
 We're continuing with the development of this, currently pursuing a SBIR grant to support this.  Super fun!
+![Nik wearing Snork](https://github.com/meteoscientific/VO2max/blob/main/images/Nik_with_snork_mask.JPG)
+
+
 
